@@ -3,6 +3,8 @@
 
 
 import ClassWorks.WorkerExe;
+import unit4.collectionsLib.Stack;
+import StackExersises.StackExersises;
 
 public class Main {
 
@@ -30,23 +32,46 @@ public class Main {
 //        System.out.println( worker.print() );
 
 
-        WorkerExe w = new WorkerExe(1, "test", 20.5, 12);
-        WorkerExe w2 = new WorkerExe(1, "test", 20.5, 12);
-        WorkerExe w3 = new WorkerExe(3, "test 3", 10, 10);
+//        WorkerExe w = new WorkerExe(1, "test", 20.5, 12);
+//        WorkerExe w2 = new WorkerExe(1, "test", 20.5, 12);
+//        WorkerExe w3 = new WorkerExe(3, "test 3", 10, 10);
+//
+//
+//        System.out.println(w.equals(w2));
+//
+//        System.out.println(w);
+//        System.out.println(w2);
+//        System.out.println(w3);
+//
+//
+//        System.out.println(w.getClass().getSimpleName());
+//        System.out.println(w2.getClass().getSimpleName());
+//        System.out.println(w3.getClass().getSimpleName());
+//
+//        System.out.println(w2.equals(w3));
 
 
-        System.out.println(w.equals(w2));
-
-        System.out.println(w);
-        System.out.println(w2);
-        System.out.println(w3);
+        Stack<Integer> st = new Stack<Integer>();
 
 
-        System.out.println(w.getClass().getSimpleName());
-        System.out.println(w2.getClass().getSimpleName());
-        System.out.println(w3.getClass().getSimpleName());
+        st.push(5);
+        st.push(4);
+        st.push(3);
+        st.push(2);
+        st.push(1);
 
-        System.out.println(w2.equals(w3));
+//        5
+//        4
+//        3
+//        2
+//        1
+
+
+//        System.out.println(StackExersises.exeOne(st));
+        System.out.println(StackExersises.exe16(st));
+
+
+
     }
 
 
