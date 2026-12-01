@@ -158,7 +158,7 @@ public class StackExersises {
 
             while ( !st1.isEmpty() ) {
 
-                String temp2 = st1.pop();
+//                String temp2 = st1.pop();
 
 
 

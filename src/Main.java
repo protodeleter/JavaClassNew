@@ -3,6 +3,9 @@
 
 
 import ClassWorks.WorkerExe;
+import Exercises.MyCircle;
+import Exercises.MyPoint;
+import Point.Point;
 import unit4.collectionsLib.Stack;
 import StackExersises.StackExersises;
 
@@ -51,14 +54,14 @@ public class Main {
 //        System.out.println(w2.equals(w3));
 
 
-        Stack<Integer> st = new Stack<Integer>();
-
-
-        st.push(5);
-        st.push(4);
-        st.push(3);
-        st.push(2);
-        st.push(1);
+//        Stack<Integer> st = new Stack<Integer>();
+//
+//
+//        st.push(5);
+//        st.push(4);
+//        st.push(3);
+//        st.push(2);
+//        st.push(1);
 
 //        5
 //        4
@@ -68,7 +71,15 @@ public class Main {
 
 
 //        System.out.println(StackExersises.exeOne(st));
-        System.out.println(StackExersises.exe16(st));
+//        System.out.println(StackExersises.exe16(st));
+
+
+
+        MyPoint mp = new MyPoint(4,5);
+
+        MyCircle mc = new MyCircle( mp , 5);
+
+        System.out.println(mc.getArea());
 
 
 
