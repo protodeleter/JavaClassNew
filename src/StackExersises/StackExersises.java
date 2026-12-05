@@ -142,6 +142,7 @@ public class StackExersises {
 
     /**
      * Complexity O(n) variable length of stack and only one loop
+     *
      * @param st
      * @return Stack of integers
      */
@@ -151,23 +152,65 @@ public class StackExersises {
         Stack<String> temp1 = new Stack<>();
         Stack<String> temp2 = new Stack<>();
 
+        int cc = 0, cc1 = 0;
 
-        while ( !st.isEmpty() ) {
+        boolean flag = true;
 
-            String temp = st.pop();
-
-            while ( !st1.isEmpty() ) {
-
-//                String temp2 = st1.pop();
-
-
-
-            }
-
+        while (!st.isEmpty()) {
+            String item_1 = st.pop();
+            temp1.push(item_1);
+            cc++;
+        }
+        while (!st1.isEmpty()) {
+            String item_2 = st1.pop();
+            temp2.push(item_2);
+            cc1++;
         }
 
-        return false;
+        if (cc != cc1) {
+            while (!temp1.isEmpty()) {
+                st.push(temp1.pop());
+            }
+            while (!temp2.isEmpty()) {
+                st1.push(temp2.pop());
+            }
+            return false;
+        }
+
+
+        String str1 = "";
+
+        for (int i = 0; i < cc - 1; i++) {
+
+            String item1 = temp1.pop();
+            String item2 = temp2.pop();
+
+            if (!item1.equals(item2)) {
+                flag = false;
+            }
+            st.push(item1);
+            st1.push(item2);
+        }
+
+        return flag;
     }
 
+    public static Stack<Integer> exe18(Stack<Integer> st, int n) {
+        Stack<Integer> temp = new Stack<>();
+        while (!st.isEmpty()) {
+            temp.push(st.pop());
+        }
+        while (!temp.isEmpty()) {
+            int pop = temp.pop();
+            if (!temp.isEmpty()) {
+                int top = temp.top();
+                if (n > top && n < pop) {
+                    st.push(n);
+                }
+            }
+            st.push(pop);
+        }
+        return st;
+    }
 
 }
